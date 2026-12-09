@@ -28,7 +28,7 @@
 - **AI CUP 2026 Fall — Go Playing-Strength and Style Prediction**
   - Track 1, player identification: private LB 0.850899, **rank 33 / 136**
   - Track 2, rank prediction: private LB 0.626634, rank 82 / 175
-- **Taipei Fall Coding Festival 2026 — [TownPass micro-service](https://github.com/hackathon-taipei/TownPass)** · team of 9
+- **Taipei Fall Coding Festival 2026 — [TownPass micro-service](https://github.com/hackathon-taipei/TownPass)** · team of 4
   - Built 鄰食蜂, a meal and care delivery service for elders who don't use phones
   - Vue 3 + FastAPI + Postgres, running inside Taipei's TownPass app
 
