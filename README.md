@@ -8,4 +8,4 @@ I started with ASR, TTS and vision models and am now moving into multimodal lear
 
 Notes from ML competitions: [machine-learning-playbooks](https://github.com/3rskine/machine-learning-playbooks)
 
-Python · PyTorch · CUDA · ESPnet · YOLO · PySide6 · n8n
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" /> <img src="https://img.shields.io/badge/CUDA-76B900?style=flat-square&logo=nvidia&logoColor=white" alt="CUDA" /> <img src="https://img.shields.io/badge/ESPnet-555555?style=flat-square" alt="ESPnet" /> <img src="https://img.shields.io/badge/YOLO-111F68?style=flat-square" alt="YOLO" /> <img src="https://img.shields.io/badge/PySide6-41CD52?style=flat-square&logo=qt&logoColor=white" alt="PySide6" /> <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="n8n" />
