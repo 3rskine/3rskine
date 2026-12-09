@@ -1,6 +1,8 @@
 ### Hi, I'm Erskine
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1500&color=58A6FF&center=true&vCenter=true&width=560&lines=ASR+%C2%B7+TTS+%C2%B7+Vision+%E2%86%92+Multimodal;Next%3A+Embodied+AI+%C2%B7+Edge+inference" alt="Speech, vision, multimodal, embodied AI" />
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1500&color=58A6FF&center=true&vCenter=true&width=560&lines=ASR+%C2%B7+TTS+%C2%B7+Vision+%E2%86%92+Multimodal;Next%3A+Embodied+AI+%C2%B7+Edge+inference" alt="Speech, vision, multimodal, embodied AI" />
+</p>
 
 Student at National Dong Hwa University (NDHU), Taiwan. Interned at the Institute of Information Science, Academia Sinica, in 2026.
 
